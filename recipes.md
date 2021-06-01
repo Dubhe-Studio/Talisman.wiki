@@ -34,7 +34,7 @@
 
     * name：可选。所合成符箓的显示名称。
 
-    * throw：可选。boolean值。决定符箓是否抛出。如不填写将默认为false。
+    * throw：可选。boolean值。决定符箓是否抛出。如不填写将默认为true。
 
     * experience: 可选。该配方消耗的经验值。
 
