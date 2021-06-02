@@ -6,7 +6,7 @@
 
 具有以下GUI界面
 
-![制符台GUI](https://z3.ax1x.com/2021/06/02/2lJ2Ks.png "制符台GUI")
+![制符台GUI](https://z3.ax1x.com/2021/06/02/2ltpT0.png "制符台GUI")
 
 以数据包
 <code>data/(namespace)/recipes</code>
