@@ -1,1 +1,1 @@
-本Wiki文本内容除另有声明外，转载时均必须注明出处，并遵守CC BY-NC-SA 4.0协议。（转载须知）
+本Wiki文本内容除另有声明外，转载时均必须注明出处，并遵守[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh "CC BY-NC-SA 4.0")协议。（转载须知）
