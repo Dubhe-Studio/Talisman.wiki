@@ -10,4 +10,4 @@
 
 以数据包
 <code>data/(namespace)/recipes</code>
-文件夹中的JSON文件储存了[自定义制符台配方](Recipes.md "自定义制符台配方")。
+文件夹中的JSON文件储存了[自定义制符台配方](Recipes/#talisman_crafting "自定义制符台配方")。
