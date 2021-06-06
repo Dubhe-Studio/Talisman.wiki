@@ -38,6 +38,6 @@
 
     * experience: 可选。该配方消耗的经验值。
 
-    * runcommand：可选。一系列在符箓落地或击中实体后由符箓本身于落点执行的命令。
+    * execute：可选。一系列在符箓落地或击中实体后由符箓本身于落点执行的命令。
 
     * custom_model_data：可选。用于设置物品模型的 overrides 属性中的物品标签 “custom_model_data”。
