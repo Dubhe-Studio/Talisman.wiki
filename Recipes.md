@@ -34,7 +34,7 @@
 
     * display：可选。用以设置所合成符箓的名称与Lore。
 
-    * throw：可选。boolean值。决定符箓是否抛出。如不填写将默认为true。
+    * throwable：可选。boolean值。决定符箓是否可抛出。如不填写将默认为true。
 
     * experience: 可选。该配方消耗的经验值。
 
